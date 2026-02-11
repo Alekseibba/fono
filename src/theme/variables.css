@@ -1,0 +1,60 @@
+/* src/theme/variables.css */
+
+:root {
+  /* --- ПАЛИТРА --- */
+  
+  /* Основной (Акцент): Глубокий синий #2E4A7D */
+  --ion-color-primary: #2E4A7D;
+  --ion-color-primary-rgb: 46, 74, 125;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #28416e;
+  --ion-color-primary-tint: #435c8a;
+
+  /* Фон страницы: Молочный #F5F3EF */
+  --ion-background-color: #F5F3EF;
+  --ion-background-color-rgb: 245, 243, 239;
+
+  /* Текст: Графит #1C1C1C */
+  --ion-text-color: #1C1C1C;
+  --ion-text-color-rgb: 28, 28, 28;
+
+  /* Карточки и поля: Чистый белый #FFFFFF */
+  --ion-item-background: #FFFFFF;
+  --ion-card-background: #FFFFFF;
+
+  /* Шрифт */
+  --ion-font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* --- ГЛОБАЛЬНЫЕ ФИКСЫ (ЧТОБЫ НЕ БЫЛО БЕЛОГО НА БЕЛОМ) --- */
+
+/* 1. Хедеры всегда молочные с темным текстом */
+ion-header, ion-toolbar {
+  --background: #F5F3EF;
+  --color: #1C1C1C;
+  color: #1C1C1C;
+}
+
+ion-title {
+  color: #1C1C1C !important;
+}
+
+/* 2. Поля ввода - всегда темный текст */
+ion-input, ion-textarea, ion-select {
+  --color: #1C1C1C !important; /* Цвет текста ввода */
+  --placeholder-color: #8C8C8C !important; /* Цвет подсказки */
+  color: #1C1C1C !important;
+}
+
+/* 3. Убираем линии у элементов списка (старый стиль) */
+ion-list, ion-item {
+  --background: transparent;
+  --border-color: transparent;
+  --inner-border-width: 0;
+}
+
+/* 4. Применяем шрифт ко всему */
+* {
+  font-family: 'IBM Plex Sans', sans-serif;
+}

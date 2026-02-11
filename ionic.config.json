@@ -1,0 +1,7 @@
+{
+  "name": "friend-finder",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
